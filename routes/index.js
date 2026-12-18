@@ -28,6 +28,7 @@ const MC_VERSIONS = [
   "26.1.2",
   "26.2.0",
   "26.3.0",
+  "26.4.1"
 ];
 const PLATFORMS = [
   "java",
