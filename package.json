@@ -12,6 +12,6 @@
   "author": "",
   "license": "MIT",
   "dependencies": {
-    "diff": "^9.0.0"
+    "diff": "^10.0.0"
   }
 }
